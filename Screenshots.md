@@ -1,1 +1,0 @@
-![Screenshots das telas do projeto.](https://photos.app.goo.gl/EUzSKvrVvNsL5ZnTA)
